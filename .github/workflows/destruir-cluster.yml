@@ -54,7 +54,7 @@ jobs:
             echo "configurado=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - uses: aws-actions/configure-aws-credentials@v4
+      - uses: aws-actions/configure-aws-credentials@v5
         if: steps.cfg.outputs.configurado == 'true'
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
